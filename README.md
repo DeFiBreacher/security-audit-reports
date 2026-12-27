@@ -7,19 +7,6 @@
  
 ---
  
-## 🎯 What I Audit
- 
-DeFi protocols written in Solidity and Rust, with a focus on:
- 
-- Flash loan attacks
-- Reentrancy
-- Oracle manipulation
-- MEV extraction
-- Access control and economic exploits
-- Cross-protocol composability risks
- 
----
- 
 ## 🧪 Tooling & Methodology
  
 | Phase | Tools / Approach |
@@ -70,6 +57,50 @@ DeFi protocols written in Solidity and Rust, with a focus on:
 | 🟡 **In Review** | Team is investigating or developing a fix |
 | ✅ **Fixed** | Patch deployed and verified by researcher |
 | ❌ **Won't Fix** | Acknowledged but accepted risk or out of scope |
+ 
+---
+ 
+<details>
+<summary><b>🛠 Maintaining this repo</b></summary>
+ 
+### Repository Structure
+ 
+```
+audits/
+├── README.md                    ← Portfolio index (you are here)
+├── findings/                    ← One file per finding
+│   └── AUDIT-YYYY-###.md        ← Named by year and sequence
+└── templates/
+    └── finding-template.md      ← Standard finding format (PoC required)
+```
+ 
+### Adding a Finding
+ 
+```bash
+# 1. Copy the template
+cp templates/finding-template.md findings/AUDIT-YYYY-###.md
+ 
+# 2. Fill out all sections (PoC is mandatory)
+ 
+# 3. Add a row to the Findings table
+ 
+# 4. Commit with a descriptive message
+git add .
+git commit -m "finding: AUDIT-YYYY-### [Protocol] [Title] [Severity]"
+git push origin main
+```
+ 
+### Findings Table
+ 
+For the first finding, replace the "No public findings yet" sentence with this table:
+ 
+```markdown
+| ID | Title | Protocol | Severity | Date | Status |
+|----|-------|----------|----------|------|--------|
+| [AUDIT-YYYY-001](./findings/AUDIT-YYYY-001.md) | Title | Protocol | 🟠 High | YYYY-MM-DD | 🔴 Open |
+```
+ 
+</details>
  
 ---
  
